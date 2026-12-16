@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 09:00:11",
+  "generated_at": "2026-12-16 09:00:11",
   "rows": [
     {
       "ch": "火山方舟",
@@ -10,7 +10,7 @@
       "url": "https://console.volcengine.com/ark",
       "note": "资源ID apikey-20260701204241-sdkv9",
       "status": "有效",
-      "detail": "可调用模型 49 个",
+      "detail": "可调用模型 52 个",
       "key_masked": "ark-cc8e7f········-10c62"
     },
     {
@@ -22,7 +22,7 @@
       "url": "https://console.volcengine.com/ark",
       "note": "资源ID apikey-20260701203335-td28z",
       "status": "有效",
-      "detail": "可调用模型 49 个",
+      "detail": "可调用模型 52 个",
       "key_masked": "ark-10b72b········-f3c92"
     },
     {
@@ -34,7 +34,7 @@
       "url": "https://console.volcengine.com/ark",
       "note": "资源ID apikey-20260621235856-sckvz",
       "status": "有效",
-      "detail": "可调用模型 49 个",
+      "detail": "可调用模型 52 个",
       "key_masked": "ark-6af1e5········-d32c8"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://console.volcengine.com/ark",
       "note": "资源ID apikey-20260620011420-6924t",
       "status": "有效",
-      "detail": "可调用模型 49 个",
+      "detail": "可调用模型 52 个",
       "key_masked": "ark-649e21········-01f78"
     },
     {
@@ -58,7 +58,7 @@
       "url": "https://console.volcengine.com/ark",
       "note": "与上方方舟 key 同账号",
       "status": "有效",
-      "detail": "可调用模型 49 个",
+      "detail": "可调用模型 52 个",
       "key_masked": "4ec412b5-c········1c8de0"
     },
     {
@@ -130,12 +130,14 @@
       "url": "https://github.com/settings/tokens",
       "note": "账户 lzp5133084，额度每小时重置",
       "status": "有效",
-      "detail": "API 余量 5000/5000",
+      "detail": "API 余量 4999/5000",
       "key_masked": "ghp_6hVhak········3uQqhD"
     }
   ],
   "models": {
     "文本对话 / 推理": [
+      "coze-2-2-turbo-261215",
+      "deepseek-v4-1-flash-1214-261214",
       "deepseek-v4-1-flash-260910",
       "deepseek-v4-1-flash-261017",
       "deepseek-v4-1-flash-economy-261017",
@@ -148,6 +150,7 @@
       "doubao-seed-2-1-pro-260628",
       "doubao-seed-2-1-pro-260915",
       "doubao-seed-2-1-turbo-260628",
+      "doubao-seed-2-2-turbo-261215",
       "doubao-seed-audio-1-5-261128",
       "doubao-seed-evolving",
       "doubao-seed-translation-250915",
@@ -197,7 +200,7 @@
       "doubao-embedding-vision-251215"
     ]
   },
-  "model_count": 49,
+  "model_count": 52,
   "billing": {
     "balance": "0",
     "frozen": "0",
