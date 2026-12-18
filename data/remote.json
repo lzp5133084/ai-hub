@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 09:00:11",
+  "generated_at": "2026-12-18 09:00:12",
   "rows": [
     {
       "ch": "火山方舟",
@@ -130,7 +130,7 @@
       "url": "https://github.com/settings/tokens",
       "note": "账户 lzp5133084，额度每小时重置",
       "status": "有效",
-      "detail": "API 余量 5000/5000",
+      "detail": "API 余量 4997/5000",
       "key_masked": "ghp_6hVhak········3uQqhD"
     }
   ],
@@ -203,13 +203,13 @@
   },
   "model_count": 53,
   "billing": {
-    "balance": "0",
+    "balance": "-0.22",
     "frozen": "0",
     "credit": "0",
     "months": [
       {
         "period": "2026-12",
-        "amount": "0.00",
+        "amount": "0.22",
         "desc": "账单已出具"
       },
       {
